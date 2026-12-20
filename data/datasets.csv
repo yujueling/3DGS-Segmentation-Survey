@@ -1,0 +1,15 @@
+﻿dataset_id,name,year,scene,annotation,task,resource_type,access_url,paper_url,conditions
+scannet,ScanNet / ScanNetv2,2017 / 2018,真实室内 RGB-D 序列,三维语义/实例、网格、相机,三维语义/实例分割,原始数据,https://github.com/ScanNet/ScanNet,https://doi.org/10.1109/CVPR.2017.261,应注明数据版本、场景划分及高斯属性到三维真值的映射规则。
+scannetpp,ScanNet++,2023,高保真室内图像与几何,几何与语义/实例相关标注,高保真三维理解,原始数据,https://github.com/scannetpp/scannetpp,https://doi.org/10.1109/ICCV51070.2023.00008,应遵循官方注册和许可要求，并注明所用标注版本及场景子集。
+replica,Replica,2019,室内扫描模型与渲染,几何、语义、实例,语义与实例分割,原始数据,https://github.com/facebookresearch/Replica-Dataset,https://arxiv.org/abs/1906.05797,合成渲染条件与真实传感器观测存在差异；应注明相机轨迹及三维标签映射方式。
+lerf,LERF,2023,自然多视图图像,多视图图像、相机参数、语言定位标注,开放词汇定位,原始数据,https://github.com/kerrj/lerf,https://doi.org/10.1109/ICCV51070.2023.01807,原始数据主要用于语言定位，不包含统一的稠密分割标注；衍生标注应单独注明来源。
+lerf_ovs,LERF 衍生分割（LangSplat）,2024,LERF 场景及派生查询掩码,测试视图二维查询掩码,开放词汇二维查询,衍生评估,https://github.com/minghanqin/LangSplat,https://doi.org/10.1109/CVPR52733.2024.01895,应注明查询清单、测试视图、标注版本及阈值设置。
+lerf_mask,LERF-Mask（Gaussian Grouping）,2024,LERF 场景及目标掩码,测试视图文本对应掩码,目标提取/分割,衍生评估,https://github.com/lkeab/gaussian-grouping/blob/main/docs/dataset.md,https://doi.org/10.1007/978-3-031-73397-0_10,该设置与 LangSplat 的衍生评估设置不同；应分别说明查询、掩码来源和测试视图。
+3dovs,3D-OVS,2023,多视图图像与相机,测试视图二维语义标注、类别词表,开放词汇分割,原始基准,https://github.com/Kunhao-Liu/3D-OVS,https://doi.org/10.52202/075280-2325,应注明类别集合、文本提示及测试视图划分；实例身份评价须另有相应标注。
+nvos,NVOS,2022,多视图场景,前景与背景涂鸦、目标掩码,交互/提示式分割,原始基准,https://jason718.github.io/nvos/,https://arxiv.org/abs/2205.14929,应注明提示类型、点击数量，以及提示由人工还是自动方式生成。
+spinnerf,SPIn-NeRF,2023,多视图场景,目标掩码及相关交互线索,目标提取/分割,原始基准,https://github.com/spinnerf3d/SPIn-NeRF,https://arxiv.org/abs/2211.12254,应注明目标掩码、交互提示及测试视图的使用方式。
+nerf_synthetic,NeRF Synthetic,2020,合成物体及多视图,图像、相机；无系统分割真值,渲染/定性展示,重建资源,https://github.com/bmild/nerf,https://doi.org/10.1007/978-3-030-58452-8_24,原始数据未提供系统的分割真值；定量分割评价须说明补充标注的来源和范围。
+mipnerf360,Mip-NeRF 360,2022,无界真实多视图,图像、相机；原始数据非分割基准,渲染/定性展示,重建资源,https://jonbarron.info/mipnerf360/,https://doi.org/10.1109/CVPR52688.2022.00539,原始数据并非专门的分割基准；用于分割评价时应说明补充掩码的来源及覆盖范围。
+dnerf,D-NeRF,2021,动态图像序列,图像、相机、时间,动态重建/定性展示,重建资源,https://github.com/albertpumarola/D-NeRF,https://arxiv.org/abs/2011.13961,原始数据主要用于动态重建；逐帧语义和实例标注须另行提供并注明来源。
+hypernerf,HyperNeRF,2021,动态场景,图像、相机、时间,动态重建/定性展示,重建资源,https://github.com/google/hypernerf,https://doi.org/10.1145/3478513.3480487,应区分原始动态数据与后续研究提供的动态分割标注。
+n3dv,N3DV / Plenoptic Video,2022,同步多相机视频,视频、相机参数,动态重建/时变查询,重建资源,https://github.com/facebookresearch/Neural_3D_Video,https://arxiv.org/abs/2103.02597,原始数据采用 CC BY-NC 4.0 许可；使用时应注明数据版本、时间覆盖范围及补充分割标注来源。

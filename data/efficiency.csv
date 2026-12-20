@@ -1,0 +1,11 @@
+﻿method_id,report,scope,metric,value,unit,qualifier,conditions,notes,survey_location,source_url,source_text_url,source_location
+langsplat,原论文报告,单场景,训练时间,25,min/场景,约,RTX 3090；1440×1080,该时间对应语言特征训练阶段；原论文未单独报告基础 3DGS 重建和二维教师特征提取时间。,综述论文表2,https://doi.org/10.1109/CVPR52733.2024.01895,https://arxiv.org/html/2312.16084v2,Sec. 4.1 Implementation Details
+langsplat,原论文报告,单场景,内存占用,4,GB,约,RTX 3090；1440×1080,原论文将该指标记为 memory，未明确区分主机内存与 GPU 显存。,综述论文表2,https://doi.org/10.1109/CVPR52733.2024.01895,https://arxiv.org/html/2312.16084v2,Sec. 4.1 Implementation Details
+opengaussian,原论文报告,LERF 单场景,训练时间,50,min/场景,约,V100 32 GB,原论文报告单场景训练时间，未单独列明基础场景重建和二维线索提取的耗时。,综述论文表2,https://doi.org/10.52202/079017-0604,https://arxiv.org/html/2406.02058v2,Appendix A.1 (2) Training Time
+opengaussian,原论文报告,ScanNet 单场景,训练时间,15,min/场景,约,V100 32 GB,原论文报告单场景训练时间，未单独列明基础场景重建和二维线索提取的耗时。,综述论文表2,https://doi.org/10.52202/079017-0604,https://arxiv.org/html/2406.02058v2,Appendix A.1 (2) Training Time
+opengaussian,原论文报告,论文未注明具体场景,二维—三维特征关联时间,1,min,约,V100 32 GB,二维—三维特征关联为一次性计算，不代表端到端处理时间。,综述论文表2,https://doi.org/10.52202/079017-0604,https://arxiv.org/html/2406.02058v2,Appendix A.1 (2) Training Time
+opengaussian,原论文报告,论文未注明具体场景,GPU 显存占用下限,16,GB,约,V100 32 GB,原论文在 V100 32 GB GPU 上报告的实际显存占用约为 16–20 GB。,综述论文表2,https://doi.org/10.52202/079017-0604,https://arxiv.org/html/2406.02058v2,Appendix A.1 (2) Training Time
+opengaussian,原论文报告,论文未注明具体场景,GPU 显存占用上限,20,GB,约,V100 32 GB,原论文在 V100 32 GB GPU 上报告的实际显存占用约为 16–20 GB。,综述论文表2,https://doi.org/10.52202/079017-0604,https://arxiv.org/html/2406.02058v2,Appendix A.1 (2) Training Time
+drsplat,PQ 编码配置,逐高斯,单高斯语言编码索引存储量,128,B/高斯,按原文配置换算,128 个 8 位索引,按 128 个 8 位索引换算为 128 B/高斯；该数值仅包含索引，不包括共享码本以及高斯几何和外观参数。,综述论文表2,https://doi.org/10.1109/CVPR52734.2025.01319,https://arxiv.org/html/2502.16652v1,Sec. 3.2; Appendix A Pre-Training / Training stage
+fastlgs,原论文报告,sofa 场景,平均查询耗时,0.52,s/次,原论文报告值,TITAN RTX；1440×1080,原论文表4报告的平均每次查询耗时，包含完整查询过程。,综述论文表2,https://doi.org/10.1609/aaai.v39i4.32410,https://arxiv.org/html/2406.01916v4,Table 4; Experiments / Implementation Details
+fastlgs,原论文报告,sofa 场景,模型大小,200,MB,原论文报告值,TITAN RTX；1440×1080,原论文表4报告的 sofa 场景模型大小。,综述论文表2,https://doi.org/10.1609/aaai.v39i4.32410,https://arxiv.org/html/2406.01916v4,Table 4; Experiments / Implementation Details

@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this resource collection, please cite it using the metadata in this file. For individual methods, datasets, or experimental results, please cite the corresponding original publications."
+title: "3DGS-Segmentation-Survey: Companion Resource Collection"
+type: dataset
+version: "0.1.4"
+authors:
+  - family-names: Min
+    given-names: Hai
+    affiliation: Hefei University of Technology
+  - family-names: Yu
+    given-names: Jueling
+    affiliation: Hefei University of Technology
+  - family-names: Zhao
+    given-names: Yang
+    affiliation: Hefei University of Technology
+  - family-names: Jia
+    given-names: Wei
+    affiliation: Hefei University of Technology
+keywords:
+  - 3D Gaussian Splatting
+  - scene segmentation
+  - open vocabulary
+  - instance segmentation
+  - evaluation protocols
